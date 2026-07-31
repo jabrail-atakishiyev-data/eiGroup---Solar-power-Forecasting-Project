@@ -1,0 +1,18 @@
+# Raw data (verilmiş data, repo-ya push edilmir)
+data/
+Description.docx
+
+# Stage 1 output CSV-ləri (böyük ölçülü, notebook-u işlədərək yenidən yaradıla bilər)
+Stage 1 Data Preparation/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
