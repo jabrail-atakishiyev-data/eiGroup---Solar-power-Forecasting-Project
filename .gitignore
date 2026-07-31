@@ -1,6 +1,5 @@
-# ==== Forecast output data (push olunmasın) ====
-Stage 3 Forecasting/forecast datas/plant1_ac_power_forecast_7days.csv
-Stage 3 Forecasting/forecast datas/plant2_ac_power_forecast_7days.csv
+# ==== Data files (məxfilik üçün, heç bir CSV push olunmur) ====
+*.csv
 
 # ==== Python ====
 __pycache__/
@@ -41,9 +40,7 @@ desktop.ini
 # ==== Logs ====
 *.log
 
-# ==== Data / model artifacts (istəsən aç) ====
-# *.csv
+# ==== Model artifacts (istəsən aç) ====
 # *.pkl
 # *.h5
 # models/
-# data/raw/
