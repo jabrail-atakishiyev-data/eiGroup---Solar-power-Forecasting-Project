@@ -1,18 +1,45 @@
-# Raw data (verilmiş data, repo-ya push edilmir)
-data/
-Description.docx
+Stage 3 Forecasting/forecast datas/plant1_ac_power_forecast_7days.csv
+Stage 3 Forecasting/forecast datas/plant2_ac_power_forecast_7days.csv
 
-# Stage 1 output CSV-ləri (böyük ölçülü, notebook-u işlədərək yenidən yaradıla bilər)
-Stage 1 Data Preparation/*.csv
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
 
-# OS
+venv/
+env/
+.venv/
+ENV/
+
+.ipynb_checkpoints/
+
+
+.env
+.env.local
+*.pem
+*.key
+
+
 .DS_Store
 Thumbs.db
+desktop.ini
+
+
+.vscode/
+.idea/
+*.swp
+
+# ==== Logs ====
+*.log
+
+# *.csv
+# *.pkl
+# *.h5
+# models/
+# data/raw/
