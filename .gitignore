@@ -1,7 +1,8 @@
+# ==== Forecast output data (push olunmasın) ====
 Stage 3 Forecasting/forecast datas/plant1_ac_power_forecast_7days.csv
 Stage 3 Forecasting/forecast datas/plant2_ac_power_forecast_7days.csv
 
-
+# ==== Python ====
 __pycache__/
 *.py[cod]
 *$py.class
@@ -12,25 +13,27 @@ dist/
 *.egg-info/
 .eggs/
 
+# ==== Virtual environments ====
 venv/
 env/
 .venv/
 ENV/
 
+# ==== Jupyter Notebook ====
 .ipynb_checkpoints/
 
-
+# ==== Environment variables / secrets ====
 .env
 .env.local
 *.pem
 *.key
 
-
+# ==== OS files ====
 .DS_Store
 Thumbs.db
 desktop.ini
 
-
+# ==== IDE / Editor ====
 .vscode/
 .idea/
 *.swp
@@ -38,6 +41,7 @@ desktop.ini
 # ==== Logs ====
 *.log
 
+# ==== Data / model artifacts (istəsən aç) ====
 # *.csv
 # *.pkl
 # *.h5
